@@ -4,6 +4,7 @@ A daily 5-minute digest of trending AI/ML papers.
 
 ## Archive
 
+- [2026-12-04](2026-12-04.md)
 - [2026-12-03](2026-12-03.md)
 - [2026-12-02](2026-12-02.md)
 - [2026-12-01](2026-12-01.md)
@@ -148,4 +149,4 @@ A daily 5-minute digest of trending AI/ML papers.
 - [2026-07-11](2026-07-11.md)
 - [2026-07-10](2026-07-10.md)
 
-Latest: **[2026-12-03](2026-12-03.md)**
+Latest: **[2026-12-04](2026-12-04.md)**
